@@ -1,7 +1,7 @@
 {
   "private": true,
-  "name": "jmbyun.github.io",
-  "description": "A personal academic website.",
+  "name": "gspark.github.io",
+  "description": "Gyeongseo Park - Personal Academic Portfolio Website",
   "version": "1.0.0",
   "license": "MIT",
   "scripts": {
@@ -11,15 +11,14 @@
     "serve": "poi --serve"
   },
   "author": {
-    "name": "jmbyun",
-    "email": "jmbyun91@gmail.com"
+    "name": "Gyeongseo Park",
+    "email": "gspark@etri.re.kr"
   },
   "dependencies": {
     "babel-runtime": "^6.26.0",
     "bulma": "^0.7.2",
     "font-awesome": "^4.7.0",
     "humps": "^2.0.1",
-    "node-sass": "^7.0.0",
     "normalize.css": "^7.0.0",
     "object-assign": "^4.1.1",
     "preload-webpack-plugin": "^3.0.0-beta.4",
@@ -30,7 +29,8 @@
   },
   "devDependencies": {
     "poi": "^12.0.0",
-    "sass-loader": "^8.0.0",
+    "sass": "^1.49.0",
+    "sass-loader": "^10.2.0",
     "serve": "^11.0.0"
   }
 }
